@@ -1,0 +1,512 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8522708937093205967
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cff85457d9fc0d14d86c9c119f18060a, type: 3}
+  m_Name: Card 5
+  m_EditorClassIdentifier: Assembly-CSharp::CardNode
+  graph: {fileID: 11400000}
+  position: {x: 680, y: 520}
+  ports:
+    keys:
+    - leftNext
+    - rightNext
+    - previous
+    values:
+    - _fieldName: leftNext
+      _node: {fileID: -8522708937093205967}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: previous
+        node: {fileID: -1948470543060547824}
+        reroutePoints: []
+      - fieldName: previous
+        node: {fileID: 1785058125653923308}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: rightNext
+      _node: {fileID: -8522708937093205967}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: previous
+        node: {fileID: -1948470543060547824}
+        reroutePoints: []
+      - fieldName: previous
+        node: {fileID: -4399925193318034064}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: previous
+      _node: {fileID: -8522708937093205967}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: rightNext
+        node: {fileID: 4165842790493447399}
+        reroutePoints: []
+      - fieldName: leftNext
+        node: {fileID: 1785058125653923308}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  previous: {fileID: 0}
+  title: Scientist
+  description: A scientist wants funding for strange experiments.
+  leftChoiceText: 
+  leftChurchDelta: -15
+  leftPeopleDelta: 15
+  leftArmyDelta: 0
+  leftTreasuryDelta: -20
+  rightChoiceText: 
+  rightChurchDelta: 15
+  rightPeopleDelta: -15
+  rightArmyDelta: 0
+  rightTreasuryDelta: 0
+  leftNext: {fileID: 0}
+  rightNext: {fileID: 0}
+--- !u!114 &-6077796202637194229
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd4c211903a3f1a40b5f4d3470d4a4a7, type: 3}
+  m_Name: Start
+  m_EditorClassIdentifier: Assembly-CSharp::StartNode
+  graph: {fileID: 11400000}
+  position: {x: -280, y: -184}
+  ports:
+    keys:
+    - firstCard
+    values:
+    - _fieldName: firstCard
+      _node: {fileID: -6077796202637194229}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: previous
+        node: {fileID: -2297562712213784283}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  firstCard: {fileID: 0}
+--- !u!114 &-4399925193318034064
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cff85457d9fc0d14d86c9c119f18060a, type: 3}
+  m_Name: Card 4
+  m_EditorClassIdentifier: Assembly-CSharp::CardNode
+  graph: {fileID: 11400000}
+  position: {x: 680, y: -56}
+  ports:
+    keys:
+    - leftNext
+    - rightNext
+    - previous
+    values:
+    - _fieldName: leftNext
+      _node: {fileID: -4399925193318034064}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: previous
+        node: {fileID: -1948470543060547824}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: rightNext
+      _node: {fileID: -4399925193318034064}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: previous
+        node: {fileID: -1948470543060547824}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: previous
+      _node: {fileID: -4399925193318034064}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: leftNext
+        node: {fileID: 4165842790493447399}
+        reroutePoints: []
+      - fieldName: rightNext
+        node: {fileID: 1785058125653923308}
+        reroutePoints: []
+      - fieldName: rightNext
+        node: {fileID: -8522708937093205967}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  previous: {fileID: 0}
+  title: Peasants
+  description: The people are asking for food during the harsh winter.
+  leftChoiceText: 
+  leftChurchDelta: 0
+  leftPeopleDelta: 25
+  leftArmyDelta: 0
+  leftTreasuryDelta: -25
+  rightChoiceText: 
+  rightChurchDelta: 0
+  rightPeopleDelta: -25
+  rightArmyDelta: 0
+  rightTreasuryDelta: 15
+  leftNext: {fileID: 0}
+  rightNext: {fileID: 0}
+--- !u!114 &-2297562712213784283
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cff85457d9fc0d14d86c9c119f18060a, type: 3}
+  m_Name: Card 1
+  m_EditorClassIdentifier: Assembly-CSharp::CardNode
+  graph: {fileID: 11400000}
+  position: {x: -72, y: 72}
+  ports:
+    keys:
+    - leftNext
+    - rightNext
+    - previous
+    values:
+    - _fieldName: leftNext
+      _node: {fileID: -2297562712213784283}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: previous
+        node: {fileID: 4165842790493447399}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: rightNext
+      _node: {fileID: -2297562712213784283}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: previous
+        node: {fileID: 1785058125653923308}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: previous
+      _node: {fileID: -2297562712213784283}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: firstCard
+        node: {fileID: -6077796202637194229}
+        reroutePoints: []
+      - fieldName: rightNext
+        node: {fileID: -1948470543060547824}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  previous: {fileID: 0}
+  title: The Bishop
+  description: The church is asking for more gold for a new cathedral.
+  leftChoiceText: 0
+  leftChurchDelta: 30
+  leftPeopleDelta: 0
+  leftArmyDelta: 0
+  leftTreasuryDelta: -20
+  rightChoiceText: 0
+  rightChurchDelta: -20
+  rightPeopleDelta: 0
+  rightArmyDelta: 0
+  rightTreasuryDelta: 10
+  leftNext: {fileID: 0}
+  rightNext: {fileID: 0}
+--- !u!114 &-1948470543060547824
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cff85457d9fc0d14d86c9c119f18060a, type: 3}
+  m_Name: Card 6
+  m_EditorClassIdentifier: Assembly-CSharp::CardNode
+  graph: {fileID: 11400000}
+  position: {x: 1048, y: 312}
+  ports:
+    keys:
+    - previous
+    - leftNext
+    - rightNext
+    values:
+    - _fieldName: previous
+      _node: {fileID: -1948470543060547824}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: leftNext
+        node: {fileID: -8522708937093205967}
+        reroutePoints: []
+      - fieldName: rightNext
+        node: {fileID: -8522708937093205967}
+        reroutePoints: []
+      - fieldName: leftNext
+        node: {fileID: -4399925193318034064}
+        reroutePoints: []
+      - fieldName: rightNext
+        node: {fileID: -4399925193318034064}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: leftNext
+      _node: {fileID: -1948470543060547824}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: previous
+        node: {fileID: 4165842790493447399}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: rightNext
+      _node: {fileID: -1948470543060547824}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: previous
+        node: {fileID: -2297562712213784283}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  previous: {fileID: 0}
+  title: PepeShnelaVataFa
+  description: pepe?
+  leftChoiceText: 
+  leftChurchDelta: 5
+  leftPeopleDelta: 10
+  leftArmyDelta: -15
+  leftTreasuryDelta: -5
+  rightChoiceText: 
+  rightChurchDelta: -2
+  rightPeopleDelta: -4
+  rightArmyDelta: 20
+  rightTreasuryDelta: 5
+  leftNext: {fileID: 0}
+  rightNext: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d01c44a7bb6c3ed49a84dd39ad535478, type: 3}
+  m_Name: New Reigns Graph
+  m_EditorClassIdentifier: Assembly-CSharp::ReignsGraph
+  nodes:
+  - {fileID: -6077796202637194229}
+  - {fileID: -2297562712213784283}
+  - {fileID: 4165842790493447399}
+  - {fileID: 1785058125653923308}
+  - {fileID: -4399925193318034064}
+  - {fileID: -8522708937093205967}
+  - {fileID: -1948470543060547824}
+--- !u!114 &1785058125653923308
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cff85457d9fc0d14d86c9c119f18060a, type: 3}
+  m_Name: Card 3
+  m_EditorClassIdentifier: Assembly-CSharp::CardNode
+  graph: {fileID: 11400000}
+  position: {x: 248, y: 552}
+  ports:
+    keys:
+    - leftNext
+    - rightNext
+    - previous
+    values:
+    - _fieldName: leftNext
+      _node: {fileID: 1785058125653923308}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: previous
+        node: {fileID: -8522708937093205967}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: rightNext
+      _node: {fileID: 1785058125653923308}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: previous
+        node: {fileID: -4399925193318034064}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: previous
+      _node: {fileID: 1785058125653923308}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: rightNext
+        node: {fileID: -2297562712213784283}
+        reroutePoints: []
+      - fieldName: leftNext
+        node: {fileID: -8522708937093205967}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  previous: {fileID: 0}
+  title: Merchant
+  description: Merchants are asking for a reduction in the market tax.
+  leftChoiceText: 
+  leftChurchDelta: 0
+  leftPeopleDelta: 20
+  leftArmyDelta: 0
+  leftTreasuryDelta: -20
+  rightChoiceText: 
+  rightChurchDelta: 0
+  rightPeopleDelta: -20
+  rightArmyDelta: 0
+  rightTreasuryDelta: 20
+  leftNext: {fileID: 0}
+  rightNext: {fileID: 0}
+--- !u!114 &4165842790493447399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cff85457d9fc0d14d86c9c119f18060a, type: 3}
+  m_Name: Card 2
+  m_EditorClassIdentifier: Assembly-CSharp::CardNode
+  graph: {fileID: 11400000}
+  position: {x: 248, y: 8}
+  ports:
+    keys:
+    - leftNext
+    - rightNext
+    - previous
+    values:
+    - _fieldName: leftNext
+      _node: {fileID: 4165842790493447399}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: previous
+        node: {fileID: -4399925193318034064}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: rightNext
+      _node: {fileID: 4165842790493447399}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: previous
+        node: {fileID: -8522708937093205967}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: previous
+      _node: {fileID: 4165842790493447399}
+      _typeQualifiedName: CardNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      connections:
+      - fieldName: leftNext
+        node: {fileID: -2297562712213784283}
+        reroutePoints: []
+      - fieldName: leftNext
+        node: {fileID: -1948470543060547824}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  previous: {fileID: 0}
+  title: General
+  description: The army requires new recruits from the villages.
+  leftChoiceText: 
+  leftChurchDelta: 0
+  leftPeopleDelta: -20
+  leftArmyDelta: 25
+  leftTreasuryDelta: -10
+  rightChoiceText: 
+  rightChurchDelta: 0
+  rightPeopleDelta: 10
+  rightArmyDelta: -20
+  rightTreasuryDelta: 0
+  leftNext: {fileID: 0}
+  rightNext: {fileID: 0}
